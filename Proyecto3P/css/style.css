@@ -1,0 +1,155 @@
+:root {
+    --radio-text-dark: #33415c;
+    --radio-navbar: #6f93bc;
+    --radio-navbar-dark: #55779c;
+    --radio-yellow: #f4d58d;
+    --radio-yellow-dark: #e0bd66;
+    --radio-red: #e8a3a0;
+    --radio-red-dark: #d98884;
+    --radio-bg: #f7f4ee;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    background-color: var(--radio-bg);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* la pagina crece y empuja el footer hasta el fondo real de la pantalla */
+body > .container {
+    flex: 1 0 auto;
+    min-width: 0;
+}
+
+.row > [class*="col-"] {
+    min-width: 0;
+}
+
+/* ===== NAVBAR ===== */
+.navbar-radio {
+    background-color: var(--radio-navbar) !important;
+}
+
+.navbar-radio .navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.navbar-radio .navbar-brand i {
+    color: var(--radio-yellow);
+    margin-right: 8px;
+}
+
+/* ===== TARJETAS ===== */
+.card-radio {
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.card-radio .card-header {
+    background-color: var(--radio-navbar);
+    color: #fff;
+    border-bottom: 3px solid var(--radio-yellow);
+    padding: 18px 24px;
+}
+
+.card-radio .card-body {
+    padding: 28px;
+}
+
+/* ===== BOTONES ===== */
+.btn-radio {
+    background-color: var(--radio-yellow);
+    border-color: var(--radio-yellow);
+    color: var(--radio-text-dark);
+    font-weight: 600;
+    transition: background-color 0.15s ease;
+}
+
+.btn-radio:hover {
+    background-color: var(--radio-yellow-dark);
+    border-color: var(--radio-yellow-dark);
+    color: var(--radio-text-dark);
+}
+
+/* ===== TABLAS ===== */
+.table-radio thead {
+    background-color: var(--radio-navbar);
+    color: #fff;
+}
+
+.table-radio tbody tr:hover {
+    background-color: #fbeceb;
+}
+
+/* ===== LOGIN ===== */
+.login-wrapper {
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--radio-navbar) 0%, var(--radio-navbar-dark) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-card {
+    width: 380px;
+    border-radius: 16px;
+    border: none;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
+}
+
+.login-card .brand-icon {
+    font-size: 2.5rem;
+    color: var(--radio-yellow);
+}
+
+/* ===== BADGES DE MODULO ===== */
+.module-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    background-color: #eaf2f8;
+    color: var(--radio-navbar-dark);
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* ===== FOOTER ===== */
+.footer-radio {
+    background-color: var(--radio-navbar);
+    color: #eef2f7;
+    border-top: 3px solid var(--radio-red);
+    padding: 24px 0;
+    margin-top: 48px;
+    flex-shrink: 0;
+}
+
+.footer-radio a {
+    color: #eef2f7;
+    text-decoration: none;
+}
+
+.footer-radio a:hover {
+    color: var(--radio-yellow);
+}
+
+.footer-radio .footer-brand {
+    font-weight: 700;
+    color: #fff;
+}
+
+.footer-radio .social-item {
+    margin-bottom: 2px;
+}
+
+.footer-radio .social-item i {
+    color: var(--radio-yellow);
+    margin-right: 6px;
+}
